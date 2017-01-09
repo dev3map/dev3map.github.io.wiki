@@ -1,6 +1,7 @@
 ### Add a new claim
 <img align="right" src="https://cloud.githubusercontent.com/assets/2612164/19094529/c98d05dc-8a90-11e6-8a54-83b705d68033.png" />
 
+0. get some [proof that you own the claim](https://www.reddit.com/r/devotedmap/comments/5mxn8b/new_claims_must_include_proof_of_usage/)
 1. open the menu at the top right
 2. click `Add a claim`
 3. start clicking on the map to add corners
@@ -16,6 +17,7 @@
 ### Edit a claim
 <img align="right" src="https://cloud.githubusercontent.com/assets/2612164/19094535/d19cfe80-8a90-11e6-9d69-37a0be8a165a.png" />
 
+0. if you're claiming new land, get some [proof that you own it](https://www.reddit.com/r/devotedmap/comments/5mxn8b/new_claims_must_include_proof_of_usage/)
 1. click on the claim to open its popup
 2. on the popup, click `edit` to open the editor
 3. edit the claim
