@@ -9,7 +9,7 @@
 Then create a `.7z`, `.zip`, or `.rar` archive with the `play.devoted.com` directory (or whatever address you use to connect to the server, also just sending the `play.devoted.com\world` directory is enough), upload it to a file hosting service of your choice (people seem to like [PixelDrain](http://pixeldra.in)), and send the link to [/u/Gjum on Reddit](https://www.reddit.com/message/compose/?to=Gjum).
 
 ### Latest combined cache
-[Download 7Zip 2017-01-04](https://pixeldra.in/u/iZ9K3o)
+[Download 7Zip 2017-02-25](https://pixeldra.in/u/PlQMSo)
 
 When you use this, please make sure the timestamps on the `x,z.zip` files are set correctly, or I won't be able to take your data. If they are all a bit in the past, and not all the same (i.e. the time you unpacked them), you're good.
 
