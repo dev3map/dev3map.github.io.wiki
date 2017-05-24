@@ -8,7 +8,8 @@
 4. set the claim name and a nice color, it should be different from other nearby claims
 5. when you are done, copy the `Claim JSON`
   <img align="right" src="https://cloud.githubusercontent.com/assets/2612164/19094558/e7762e7a-8a90-11e6-9657-187ef58e43fe.png" />
-  and [post it on /r/DevotedMap](https://www.reddit.com/r/devotedmap/submit?selftext=true), example:
+
+and [post it on /r/DevotedMap](https://www.reddit.com/r/devotedmap/submit?selftext=true), example:
 
 ```
 {"name":"Aquila","color":"#0099ff","positions":[ ... ]}
